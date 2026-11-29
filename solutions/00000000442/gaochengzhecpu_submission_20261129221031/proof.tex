@@ -1,0 +1,70 @@
+\documentclass[11pt]{article}
+\usepackage[margin=.85in]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage[hidelinks]{hyperref}
+
+\begin{document}
+\begin{center}
+{\Large Conjecture 00000000442: products of ribbon Schur functions}
+\end{center}
+
+For a composition $\alpha$ of $n>0$, encode its partial sums less than
+$n$ by a word $w$ of $n-1$ bits. Write $H_w$ for the complete basis element,
+the ordered product of the complete generators indexed by the parts of
+$\alpha$, and $R_w$ for its ribbon Schur function. In the complete basis
+the ribbon expansion is the signed sum over coarsenings of $\alpha$
+\cite[Sections 3.2 and 4.4]{gkllrt}. Coarsening deletes cuts, so this is
+\[
+ R_w=\sum_{v\in\{0,1\}^{n-1}} c(w,v)H_v,\qquad
+ c(w,v)=\prod_j d(w_j,v_j),\qquad
+ \bigl(d(a,b)\bigr)_{a,b=0,1}=
+ \begin{pmatrix}1&0\\-1&1\end{pmatrix}.
+\]
+Here the two rows of the matrix correspond to $a=0,1$. A retained cut
+contributes $1$, a deleted cut contributes $-1$, and a cut absent from
+the original word cannot appear in the coarsening.
+
+The complete generators multiply by concatenation of their lists of
+parts, so $H_pH_q=H_{p\,1\,q}$. For cut words $u,v$, take a test word
+$p\,b\,q$ with $|p|=|u|$ and $|q|=|v|$. Its complete coefficient in
+$R_uR_v$ is $c(u,p)c(v,q)$ for $b=1$ and $0$ for $b=0$. Its complete
+coefficient in $R_{u\,0\,v}+R_{u\,1\,v}$ is
+$c(u,p)(d(0,b)+d(1,b))c(v,q)$, which gives the same values.
+Thus $R_uR_v=R_{u\,0\,v}+R_{u\,1\,v}$. Iterating gives
+\[
+ R_{w_1}\cdots R_{w_r}
+  =\sum_{(b_1,\ldots,b_{r-1})\in\{0,1\}^{r-1}}
+    R_{w_1\,b_1\,w_2\cdots b_{r-1}\,w_r}
+ \qquad (r\ge1).
+\]
+The junction positions depend only on the sizes of the factors. Two
+different choices at those positions give different words. Each ribbon
+coefficient is therefore either $0$ or $1$. A degree-zero factor is the
+unit, and the empty product has coefficient $1$ at the empty ribbon.
+
+To describe the tableaux counted by the formula, view a ribbon from
+southwest to northeast as a path of boxes. A step east within a row
+represents $0$, and a step north into the next row represents $1$.
+On the output ribbon, consider tilings by ribbons numbered $1,\ldots,r$
+in path order, with tile $i$ of the shape prescribed by $w_i$.
+Equivalently, label the boxes by weakly increasing tile numbers along
+the path, with the boxes carrying label $i$ forming that tile. The size
+of each factor forces the interval occupied by its tile. The internal
+steps of that interval must spell $w_i$ and the step into the next tile
+can be either east or north. Thus the tableaux of a given output shape
+are in bijection with the junction choices that produce its cut word,
+giving the stated counting interpretation.
+
+The Lean project checks the complete-basis identity for any number of
+positive-degree factors. It also verifies that the output list has no
+repetitions and that a word occurs exactly when its consecutive tiles
+match all the prescribed factor shapes.
+
+\begin{thebibliography}{1}
+\bibitem{gkllrt} I.~M. Gelfand, D.~Krob, A.~Lascoux, B.~Leclerc,
+V.~S. Retakh, and J.-Y. Thibon,
+\emph{Noncommutative symmetric functions},
+Adv. Math. 112 (1995), 218--348.
+\href{https://arxiv.org/abs/hep-th/9407124}{arXiv:hep-th/9407124}.
+\end{thebibliography}
+\end{document}
