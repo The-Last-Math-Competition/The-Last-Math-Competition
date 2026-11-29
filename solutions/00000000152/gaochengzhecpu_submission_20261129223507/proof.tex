@@ -1,0 +1,74 @@
+\documentclass[11pt]{article}
+\usepackage[margin=.85in]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage[hidelinks]{hyperref}
+
+\begin{document}
+\begin{center}
+{\Large Conjecture 00000000152: two convergent sums and different laws}
+\end{center}
+
+For a function $\psi$ on the positive integers, let
+\[
+E(\psi)=\{\alpha\in[0,1):\|p\alpha\|<\psi(p)
+                 \text{ for infinitely many primes }p\},
+\]
+where $\|x\|$ denotes distance to the nearest integer. Take the two
+nonincreasing functions $\psi_1(n)=1/n$ and $\psi_2(n)=1/n^2$.
+Both conjectured series converge:
+\[
+\sum_{p}\frac{\psi_1(p)}p=\sum_p\frac1{p^2}<\infty,
+\qquad
+\sum_{p}\frac{\psi_2(p)}p=\sum_p\frac1{p^3}<\infty.
+\]
+Indeed, for $n\ge2$, $1/n^3\le1/n^2\le1/(n-1)-1/n$, so the
+positive partial sums over primes are bounded by the full telescoping
+sum.
+
+The relevant series is instead $\sum_p\psi(p)$, even for a
+nonnegative function that is not monotone. Indeed, multiplication by
+$p$ modulo one preserves Lebesgue measure on $[0,1)$, by splitting
+the interval into $p$ intervals of length $1/p$ on each of which the
+map has slope $p$. Therefore
+\[
+\bigl|\{\alpha:\|p\alpha\|<\psi(p)\}\bigr|\le2\psi(p).
+\]
+If $\sum_p\psi(p)$ converges, the first Borel--Cantelli lemma gives
+$|E(\psi)|=0$.
+
+If $\sum_p\psi(p)$ diverges, set $u(q)=\psi(q)/2$ for primes $q$ and
+$u(q)=0$ otherwise. For a prime $p\ge2$ we have
+\[
+\frac{\varphi(p)u(p)}p=\frac{p-1}{2p}\psi(p)\ge\frac14\psi(p).
+\]
+Thus $\sum_{q\ge1}\varphi(q)u(q)/q$ diverges. The Duffin--Schaeffer
+theorem of Koukoulopoulos and Maynard \cite[Theorem~1]{km} therefore
+gives, for almost every $\alpha$, infinitely many reduced fractions
+$a/q$ satisfying $|\alpha-a/q|\le u(q)/q$. We may remove the null
+set of rational $\alpha$, so every such $q$ is a prime $p$ with
+$\psi(p)>0$. For each of these denominators,
+\[
+\|p\alpha\|\le |p\alpha-a|\le\frac12\psi(p)<\psi(p).
+\]
+Hence $E(\psi)$ has full measure. In particular, Euler's divergence
+of $\sum_p1/p$ gives $|E(\psi_1)|=1$, while the telescoping bound
+for $\sum_p1/p^2$ gives $|E(\psi_2)|=0$.
+
+The two conjectured sums have the same convergence status, while the
+sets of almost-everywhere solutions have opposite measures. This
+disproves the proposed series criterion.
+
+The Lean project verifies the finite series comparisons for these
+two witnesses using common-denominator scaling. It includes the
+telescoping upper bounds and the Duffin--Schaeffer lower comparison
+$(p-1)/(2p^2)\ge 1/(4p)$ for $\psi_1$. The analytical limit and
+measure arguments are given above using the cited theorem and
+the classical divergence and Borel--Cantelli results.
+
+\begin{thebibliography}{1}
+\bibitem{km} D.~Koukoulopoulos and J.~Maynard,
+\emph{On the Duffin--Schaeffer conjecture},
+Ann. of Math. 192 (2020), 251--307.
+\href{https://doi.org/10.4007/annals.2020.192.1.5}{doi:10.4007/annals.2020.192.1.5}.
+\end{thebibliography}
+\end{document}
