@@ -10,7 +10,7 @@ archived under solutions/[number_ID]/review/. After the full re-audit of 2026-10
 reverted to open unless another valid submission remains); 98 PRs were closed unmerged with  
 full review comments.
 
-**Total solved: 1134 / 10000 conjectures** — 109 proven, 1025 disproven.
+**Total solved: 1141 / 10000 conjectures** — 109 proven, 1032 disproven.
 
 Ranking is by **Solved** (accepted submissions), ties broken by first solves.
 
@@ -24,7 +24,7 @@ Ranking is by **Solved** (accepted submissions), ties broken by first solves.
 | 6 | [C0ldSmi1e](https://github.com/C0ldSmi1e) | 80 | 80 | 10 | 70 |
 | 7 | [orionsheep](https://github.com/orionsheep) | 65 | 65 | 0 | 65 |
 | 8 | [Galaxy-0](https://github.com/Galaxy-0) | 40 | 40 | 6 | 34 |
-| 9 | [feiyuzeng2006](https://github.com/feiyuzeng2006) | 36 | 36 | 8 | 28 |
+| 9 | [feiyuzeng2006](https://github.com/feiyuzeng2006) | 43 | 43 | 8 | 35 |
 | 10 | [jilint777](https://github.com/jilint777) | 34 | 34 | 2 | 32 |
 | 11 | [SucRunBug](https://github.com/SucRunBug) | 18 | 18 | 2 | 16 |
 | 12 | [idealistichacker](https://github.com/idealistichacker) | 17 | 17 | 4 | 13 |
@@ -181,12 +181,13 @@ P = proof, D = disproof, ★ = first solve of the conjecture. Same-day ties (202
 #6685★ (D), #7147★ (D), #7534★ (D), #7753★ (D), #7811★ (D), #7978★ (D), #8196★ (D), #8207★ (D), #8420★ (D)
 #8872★ (D), #8875★ (D), #9343★ (D), #9361★ (P)
 
-### feiyuzeng2006 — 36 solved (36 first)
+### feiyuzeng2006 — 43 solved (43 first)
 
 #6★ (D), #8★ (D), #13★ (D), #34★ (P), #44★ (D), #45★ (D), #46★ (D), #47★ (P), #49★ (P)
 #50★ (P), #51★ (P), #117★ (P), #162★ (D), #269★ (D), #953★ (P), #1034★ (D), #1063★ (D), #1666★ (D)
 #2040★ (D), #2042★ (D), #2058★ (D), #2060★ (D), #2486★ (P), #2850★ (D), #3631★ (D), #3965★ (D), #3967★ (D)
-#4163★ (D), #4280★ (D), #7780★ (D), #7965★ (D), #7976★ (D), #7990★ (D), #8176★ (D), #8256★ (D), #8869★ (D)
+#4163★ (D), #4280★ (D), #7756★ (D), #7780★ (D), #7845★ (D), #7965★ (D), #7976★ (D), #7990★ (D), #8176★ (D)
+#8249★ (D), #8256★ (D), #8435★ (D), #8581★ (D), #8785★ (D), #8869★ (D), #9168★ (D)
 
 ### jilint777 — 34 solved (34 first)
 

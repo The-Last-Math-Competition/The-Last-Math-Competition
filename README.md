@@ -30,7 +30,7 @@ This is The Last Math Competition — possibly the last mathematics competition 
 
 ## Leaderboard
 
-Current standings as of 2026-11-30 — **1134 of the 10,000 conjectures solved** (109 proofs, 1025 disproofs). Every submission below passed the full audit — LaTeX source, PDF, and a Lean 4 project (Mathlib or self-contained core Lean) that compiles with no `sorry`, no `native_decide`, and no extra axioms — together with a semantic review confirming that the Lean theorem establishes the conjecture or its negation. Complete per-solver conjecture lists: [leaderboard.md](./leaderboard.md).
+Current standings as of 2026-11-30 — **1141 of the 10,000 conjectures solved** (109 proofs, 1032 disproofs). Every submission below passed the full audit — LaTeX source, PDF, and a Lean 4 project (Mathlib or self-contained core Lean) that compiles with no `sorry`, no `native_decide`, and no extra axioms — together with a semantic review confirming that the Lean theorem establishes the conjecture or its negation. Complete per-solver conjecture lists: [leaderboard.md](./leaderboard.md).
 
 | # | GitHub ID | Solved | First solves | Proven | Disproven |
 |---|----------|-------:|-------------:|-------:|----------:|
@@ -42,7 +42,7 @@ Current standings as of 2026-11-30 — **1134 of the 10,000 conjectures solved**
 | 6 | [C0ldSmi1e](https://github.com/C0ldSmi1e) | 80 | 80 | 10 | 70 |
 | 7 | [orionsheep](https://github.com/orionsheep) | 65 | 65 | 0 | 65 |
 | 8 | [Galaxy-0](https://github.com/Galaxy-0) | 40 | 40 | 6 | 34 |
-| 9 | [feiyuzeng2006](https://github.com/feiyuzeng2006) | 36 | 36 | 8 | 28 |
+| 9 | [feiyuzeng2006](https://github.com/feiyuzeng2006) | 43 | 43 | 8 | 35 |
 | 10 | [jilint777](https://github.com/jilint777) | 34 | 34 | 2 | 32 |
 | 11 | [SucRunBug](https://github.com/SucRunBug) | 18 | 18 | 2 | 16 |
 | 12 | [idealistichacker](https://github.com/idealistichacker) | 17 | 17 | 4 | 13 |
