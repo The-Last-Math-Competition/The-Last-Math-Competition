@@ -8,7 +8,8 @@ establishes the conjecture or its negation, and (per the reviewer rules) a solut
 archived under solutions/[number_ID]/review/. After the full re-audit of 2026-10-03,  
 26 merged submissions in total were removed as wrong or incomplete (their conjectures  
 reverted to open unless another valid submission remains); 98 PRs were closed unmerged with  
-full review comments.
+full review comments. On 2026-11-30 the 129 then-open PRs were re-audited: 70 were merged
+(3 proofs, 67 disproofs) and 59 were closed unmerged with a specific semantic review comment.
 
 **Total solved: 1141 / 10000 conjectures** — 109 proven, 1032 disproven.
 
