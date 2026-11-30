@@ -30,19 +30,19 @@ This is The Last Math Competition — possibly the last mathematics competition 
 
 ## Leaderboard
 
-Current standings as of 2026-11-06 — **1071 of the 10,000 conjectures solved** (106 proofs, 965 disproofs). Every submission below passed the full audit — LaTeX source, PDF, and a Lean 4 project (Mathlib or self-contained core Lean) that compiles with no `sorry`, no `native_decide`, and no extra axioms — together with a semantic review confirming that the Lean theorem establishes the conjecture or its negation. Complete per-solver conjecture lists: [leaderboard.md](./leaderboard.md).
+Current standings as of 2026-11-30 — **1134 of the 10,000 conjectures solved** (109 proofs, 1025 disproofs). Every submission below passed the full audit — LaTeX source, PDF, and a Lean 4 project (Mathlib or self-contained core Lean) that compiles with no `sorry`, no `native_decide`, and no extra axioms — together with a semantic review confirming that the Lean theorem establishes the conjecture or its negation. Complete per-solver conjecture lists: [leaderboard.md](./leaderboard.md).
 
 | # | GitHub ID | Solved | First solves | Proven | Disproven |
 |---|----------|-------:|-------------:|-------:|----------:|
 | 1 | [ziangni-sys](https://github.com/ziangni-sys) | 193 | 193 | 16 | 177 |
 | 2 | [Jackmeson1](https://github.com/Jackmeson1) | 174 | 174 | 32 | 142 |
-| 3 | [gaochengzhecpu](https://github.com/gaochengzhecpu) | 168 | 168 | 14 | 154 |
+| 3 | [gaochengzhecpu](https://github.com/gaochengzhecpu) | 231 | 231 | 17 | 214 |
 | 4 | [lizaixi01](https://github.com/lizaixi01) | 95 | 95 | 2 | 93 |
 | 5 | [earthking11](https://github.com/earthking11) | 94 | 94 | 1 | 93 |
 | 6 | [C0ldSmi1e](https://github.com/C0ldSmi1e) | 80 | 80 | 10 | 70 |
 | 7 | [orionsheep](https://github.com/orionsheep) | 65 | 65 | 0 | 65 |
 | 8 | [Galaxy-0](https://github.com/Galaxy-0) | 40 | 40 | 6 | 34 |
-| 9 | [feiyuceng06-prog](https://github.com/feiyuceng06-prog) | 36 | 36 | 8 | 28 |
+| 9 | [feiyuzeng2006](https://github.com/feiyuzeng2006) | 36 | 36 | 8 | 28 |
 | 10 | [jilint777](https://github.com/jilint777) | 34 | 34 | 2 | 32 |
 | 11 | [SucRunBug](https://github.com/SucRunBug) | 18 | 18 | 2 | 16 |
 | 12 | [idealistichacker](https://github.com/idealistichacker) | 17 | 17 | 4 | 13 |
